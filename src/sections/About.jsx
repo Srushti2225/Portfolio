@@ -10,12 +10,12 @@ const About = () => {
       desc: "B.Tech. in Computer Science Engineering",
       subdesc: "Rajarambapu Institute of Technology, Ishwarpur, Maharashtra"
     },
-    
+
     {
       icon: <FolderGit2 size={24} />,
       title: "Projects",
-      desc: "4+ Completed Projects",
-      subdesc: "Disney Clone, E-commerce"
+      desc: "5+ Completed Projects",
+      subdesc: "WorkDesk, Disney Clone"
     },
     {
       icon: <Cpu size={24} />,
@@ -54,9 +54,9 @@ const About = () => {
   return (
     <section id="about">
       <div className="about-container">
-        
+
         {/* Left Side: Biography */}
-        <motion.div 
+        <motion.div
           className="about-content"
           initial="hidden"
           whileInView="visible"
@@ -64,26 +64,34 @@ const About = () => {
           variants={textVariants}
         >
           <h2 className="section-title about-title">About Me</h2>
-          
+
           <p className="about-text">
-            I'm a Computer Science Engineering student passionate about software development and problem-solving. Skilled in HTML, CSS, JavaScript, MySQL, Java, and Data Structures, I enjoy developing efficient applications and exploring new technologies to enhance my technical expertise.
+            I'm a Computer Engineering student who loves building full-stack applications
+            from database to user interface. I work mainly with Java, Spring Boot, React.js,
+            and MySQL, and I enjoy turning real-world problems into clean, secure, and
+            scalable software. My recent project, WorkDesk, is a deployed multi-tenant
+            helpdesk platform with JWT-based role access control, 25+ REST APIs, and 27 unit tests.
           </p>
 
           <p className="about-text">
-            My goal is to become a skilled Software Engineer capable of building impactful digital solutions. 
-            I love translating complex engineering requirements into beautiful, accessible user experiences that perform seamlessly.
+            I'm strong in Data Structures, OOP, and problem-solving, and I care about
+            writing maintainable code and designing APIs that are reliable and easy to use.
+            I'm currently seeking an entry-level Software Engineering role where I can
+            learn from experienced teams and build products that make a real impact.
           </p>
 
           <div className="about-tech-focus">
             <span className="tech-tag">Java</span>
-            <span className="tech-tag">Frontend Development</span>
-            <span className="tech-tag">Database Integration</span>
-            <span className="tech-tag">Responsive UI/UX Design</span>
+            <span className="tech-tag">Spring Boot</span>
+            <span className="tech-tag">React.js</span>
+            <span className="tech-tag">REST APIs</span>
+            <span className="tech-tag">MySQL</span>
+            <span className="tech-tag">JWT Authentication</span>
           </div>
         </motion.div>
 
         {/* Right Side: Stats Grid */}
-        <motion.div 
+        <motion.div
           className="about-stats-grid"
           initial="hidden"
           whileInView="visible"
@@ -91,8 +99,8 @@ const About = () => {
           variants={containerVariants}
         >
           {stats.map((stat, idx) => (
-            <motion.div 
-              key={idx} 
+            <motion.div
+              key={idx}
               className="glass-card stat-card interactive"
               variants={cardVariants}
             >

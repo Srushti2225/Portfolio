@@ -1,57 +1,70 @@
-import { Terminal, Globe, Server, Wrench, BookOpen, Palette } from 'lucide-react';
+import { Terminal, Globe, Database, Server, Wrench, BookOpen, Palette } from 'lucide-react';
 import { motion } from 'framer-motion';
 import './Skills.css';
 
 const Skills = () => {
   const skillsData = [
-    {
-      category: "Programming Languages",
-      icon: <Terminal size={22} className="category-icon" />,
-      skills: [
-        { name: "Java", level: "95%" },
-        { name: "C++", level: "85%" },
-        { name: "C", level: "75%" },
-        { name: "JavaScript", level: "80%" }
-      ]
-    },
-    {
-      category: "Frontend Dev",
-      icon: <Globe size={22} className="category-icon" />,
-      skills: [
-        { name: "HTML5", level: "97%" },
-        { name: "CSS3", level: "95%" },
-        { name: "Tailwind CSS", level: "95%" },
-        { name: "React.js", level: "90%" }
-      ]
-    },
-    {
-      category: "Backend & Database",
-      icon: <Server size={22} className="category-icon" />,
-      skills: [
-        { name: "MySQL / SQL", level: "90%" },
-        { name: "Node.js", level: "Learning", numericVal: "45%" }
-      ]
-    },
-    {
-      category: "UI/UX & Design",
-      icon: <Palette size={22} className="category-icon" />,
-      skills: [
-        { name: "UI/UX Design", level: "85%" },
-        { name: "Figma", level: "90%" },
-        { name: "Canva", level: "85%" }
-      ]
-    },
-    {
-      category: "Tools & Technologies",
-      icon: <Wrench size={22} className="category-icon" />,
-      skills: [
-        { name: "Git & GitHub", level: "85%" },
-        { name: "VS Code", level: "90%" },
-        { name: "Eclipse", level: "75%" },
-        { name: "Intellij IDEA", level: "80%" }
+  {
+    category: "Programming Languages",
+    icon: <Terminal size={22} className="category-icon" />,
+    skills: [
+      { name: "Java", level: "85%" },
+      { name: "Python", level: "55%" },
+      { name: "SQL", level: "85%" },
+      { name: "JavaScript", level: "75%" },
+      { name: "C", level: "80%" }
+    ]
+  },
+  {
+    category: "Backend Development",
+    icon: <Server size={22} className="category-icon" />,
+    skills: [
+      { name: "Spring Boot", level: "75%" },
+      { name: "REST APIs", level: "80%" },
+      { name: "Spring Security & JWT", level: "70%" },
+      { name: "JPA / Hibernate", level: "70%" },
+      { name: "JDBC", level: "75%" }
+    ]
+  },
+  {
+    category: "Frontend Development",
+    icon: <Globe size={22} className="category-icon" />,
+    skills: [
+      { name: "React.js", level: "80%" },
+      { name: "Tailwind CSS", level: "85%" },
+      { name: "HTML5 & CSS3", level: "85%" },
+      { name: "Responsive Design", level: "85%" }
+    ]
+  },
+  {
+    category: "Database",
+    icon: <Database size={22} className="category-icon" />,
+    skills: [
+      { name: "MySQL", level: "80%" },
+      { name: "Flyway Migrations", level: "65%" },
+      { name: "Database Design", level: "70%" }
+    ]
+  },
+  {
+    category: "Tools & Testing",
+    icon: <Wrench size={22} className="category-icon" />,
+    skills: [
+      { name: "Git & GitHub", level: "85%" },
+      { name: "Maven", level: "70%" },
+      { name: "Postman & Swagger", level: "75%" },
+      { name: "JUnit & Mockito", level: "70%" },
+      { name: "IntelliJ IDEA / VS Code", level: "85%" }
+    ]
+  },
+  {
+    category: "Design (Basics)",
+    icon: <Palette size={22} className="category-icon" />,
+    skills: [
+      { name: "Figma", level: "70%" },
+      { name: "Canva", level: "75%" }
+    ]
+  },
 
-      ]
-    },
     {
       category: "Core CS Concepts",
       icon: <BookOpen size={22} className="category-icon" />,

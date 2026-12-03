@@ -3,7 +3,6 @@ import { ExternalLink, Sparkles, CheckCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import './Projects.css';
 
-
 // Custom inline SVG for Github (deprecated in recent lucide-react)
 const Github = ({ size = 20, ...props }) => (
   <svg
@@ -26,70 +25,116 @@ const Github = ({ size = 20, ...props }) => (
 const Projects = () => {
   const [activeFilter, setActiveFilter] = useState('All');
 
-  const filters = ['All', 'React.js', 'Tailwind CSS', 'Full Stack', 'HTML & CSS'];
+  const filters = ['All', 'Full Stack', 'Java', 'React.js', 'Machine Learning', 'HTML & CSS'];
+
+  // Featured project: WorkDesk
+  const featuredProject = {
+    title: "WorkDesk – Multi-Tenant IT Helpdesk",
+    categories: ["Full Stack", "Java", "React.js"],
+    description:
+      "Deployed helpdesk platform where each organization's users, tickets, and analytics stay fully isolated. Features JWT-based role access for Employees, Agents, and Admins, 25+ REST APIs, ticket lifecycle tracking, and admin analytics dashboards.",
+    image: "https://plus.unsplash.com/premium_photo-1661766112409-837bef9f809c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    tags: ["Java", "Spring Boot", "React.js", "MySQL", "JWT"],
+    highlights: [
+      "Multi-tenant data isolation",
+      "JWT and role-based access control",
+      "25+ REST APIs with Swagger docs",
+      "27 JUnit/Mockito tests",
+    ],
+    demoLink: "https://frontend-brown-two-w5m1eh29ja.vercel.app/",
+    codeLink: "https://github.com/Srushti2225/WorkDesk",
+  };
 
   const projectsData = [
     {
       id: 1,
       title: "Disney+ Clone",
-      category: "React.js",
-      description: "Developed a Disney+ inspired streaming platform UI using React.js and Tailwind CSS. Implemented dynamic movie fetching, responsive layouts, and reusable components.",
-      image: "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=600",
+      categories: ["React.js"],
+      description:
+        "Disney+ inspired streaming UI built with React.js and Tailwind CSS, fetching live movie data from the TMDB API with reusable components and responsive layouts.",
+      image:
+        "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=600",
       tags: ["React.js", "Tailwind CSS", "JavaScript", "TMDB API"],
       demoLink: "https://disney-clone-alpha.vercel.app",
-      codeLink: "https://github.com/srushti2225/disney-clone"
+      codeLink: "https://github.com/srushti2225/disney-clone",
     },
     {
       id: 2,
-      title: "Tailwind CSS Landing Page",
-      category: "Tailwind CSS",
-      description: "A modern responsive landing page built using Tailwind CSS with clean UI design and mobile-first responsiveness.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600",
-      tags: ["HTML", "Tailwind CSS"],
-      demoLink: "https://srushti2225.github.io/Tailwindcss-project/",
-      codeLink: "https://github.com/srushti2225/Tailwindcss-project"
+      title: "Banking System",
+      categories: ["Java"],
+      description:
+        "Menu-driven banking application with PIN-secured login, deposits, withdrawals, and fund transfers using JDBC commit/rollback transactions.",
+      image:
+        "https://plus.unsplash.com/premium_photo-1733306583396-8621f2906a82?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      tags: ["Java", "JDBC", "MySQL", "OOP"],
+      codeLink: "https://github.com/srushti2225/Banking-System",
     },
     {
       id: 3,
+      title: "Cybersecurity Anomaly Detection",
+      categories: ["Machine Learning"],
+      description:
+        "Unsupervised ML pipeline that detects network attacks on the NSL-KDD dataset, comparing K-Means, DBSCAN, Isolation Forest, One-Class SVM, and Autoencoder models.",
+      image: "https://plus.unsplash.com/premium_photo-1714618835760-5b2175ad3249?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      tags: ["Python", "Scikit-learn", "TensorFlow", "Pandas"],
+      codeLink: "https://github.com/Srushti2225/Cyber_Anomaly_Detection",
+    },
+    {
+      id: 4,
+      title: "Camping Booking Website",
+      categories: ["Full Stack"],
+      description:
+        "Full-stack camping reservation platform with booking management, admin panel, customer reviews, and MySQL-backed availability tracking.",
+      image:
+        "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&q=80&w=600",
+      tags: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+
+    },
+    {
+      id: 5,
+      title: "Tailwind CSS Landing Page",
+      categories: ["HTML & CSS"],
+      description:
+        "Modern responsive landing page built with Tailwind CSS, with a clean mobile-first layout.",
+      image:
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600",
+      tags: ["HTML", "Tailwind CSS"],
+      demoLink: "https://srushti2225.github.io/Tailwindcss-project/",
+      codeLink: "https://github.com/srushti2225/Tailwindcss-project",
+    },
+    {
+      id: 6,
       title: "Restaurant Menu Website",
-      category: "HTML & CSS",
-      description: "Interactive restaurant menu application featuring category filtering and responsive design.",
-      image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=600",
+      categories: ["HTML & CSS"],
+      description:
+        "Interactive restaurant menu with category filtering and a responsive design.",
+      image:
+        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=600",
       tags: ["HTML", "CSS"],
       demoLink: "https://srushti2225.github.io/Restaurant-menu/",
-      codeLink: "https://github.com/srushti2225/Restaurant-menu"
+      codeLink: "https://github.com/srushti2225/Restaurant-menu",
     },
-    
+    {
+      id: 7,
+      title: "TrendSense – AI Fashion & Beauty Trend Forecasting",
+      categories: ["Machine Learning"],
+      description:
+        "Multi-agent ML system that forecasts short-term Google Trends direction for user-selected keywords, compares four classifiers against time-series baselines, and returns explainable INVEST / WAIT / AVOID recommendations.",
+      image: "https://images.unsplash.com/photo-1647510284152-473953f84acc?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", 
+      tags: ["Python", "Scikit-learn", "XGBoost", "Hugging Face", "Google Trends API"],
+      demoLink: "",
+      codeLink: "https://github.com/shreyapatil05/TrendSense",
+    },
   ];
 
-  // Separated Featured project as requested (Camping Booking Website)
-  const featuredProject = {
-    title: "Camping Booking Website",
-    category: "Full Stack",
-    description: "A complete full-stack camping booking platform developed independently using HTML, CSS, JavaScript, PHP, and MySQL. Features include booking management, admin panel, review system, dynamic content management, and database integration.",
-    image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&q=80&w=800",
-    tags: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
-    highlights: [
-      "Booking management flow",
-      "Dynamic Admin Panel",
-      "Interactive Review system",
-      "Database integration (MySQL)"
-    ],
-    demoLink: "#contact", // custom scroll anchor to contact since it was developed locally
-  };
-
   // Filter projects based on selection
-  const filteredProjects = activeFilter === 'All'
-    ? projectsData
-    : projectsData.filter(project => {
-        if (activeFilter === 'React.js') return project.tags.includes('React.js');
-        if (activeFilter === 'Tailwind CSS') return project.tags.includes('Tailwind CSS');
-        if (activeFilter === 'HTML & CSS') return project.tags.includes('CSS') || (project.tags.includes('HTML') && !project.tags.includes('Tailwind CSS'));
-        if (activeFilter === 'Full Stack') return false; // featured project handles Full Stack
-        return true;
-      });
+  const filteredProjects =
+    activeFilter === 'All'
+      ? projectsData
+      : projectsData.filter((project) => project.categories.includes(activeFilter));
 
-  const shouldShowFeatured = activeFilter === 'All' || activeFilter === 'Full Stack';
+  const shouldShowFeatured =
+    activeFilter === 'All' || featuredProject.categories.includes(activeFilter);
 
   return (
     <section id="projects">
@@ -121,10 +166,10 @@ const Projects = () => {
               className="glass-card featured-project-card interactive"
             >
               <div className="featured-image-wrapper">
-                <img 
-                  src={featuredProject.image} 
-                  alt={featuredProject.title} 
-                  className="featured-image" 
+                <img
+                  src={featuredProject.image}
+                  alt={featuredProject.title}
+                  className="featured-image"
                 />
               </div>
 
@@ -134,10 +179,8 @@ const Projects = () => {
                   Featured Project
                 </span>
                 <h3 className="featured-title">{featuredProject.title}</h3>
-                
-                <p className="featured-desc">
-                  {featuredProject.description}
-                </p>
+
+                <p className="featured-desc">{featuredProject.description}</p>
 
                 <div className="featured-highlights">
                   {featuredProject.highlights.map((highlight, index) => (
@@ -155,20 +198,28 @@ const Projects = () => {
                 </div>
 
                 <div className="project-actions">
-                  <a 
-                    href={featuredProject.demoLink} 
-                    className="glow-btn project-btn interactive"
-                    onClick={(e) => {
-                      if (featuredProject.demoLink.startsWith('#')) {
-                        e.preventDefault();
-                        document.getElementById(featuredProject.demoLink.substring(1)).scrollIntoView({ behavior: 'smooth' });
-                      }
-                    }}
-                  >
-                    <span>Request Demo</span>
-                    <ExternalLink size={14} />
-                  </a>
-
+                  {featuredProject.demoLink && (
+                    <a
+                      href={featuredProject.demoLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="glow-btn project-btn interactive"
+                    >
+                      <span>Live Demo</span>
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
+                  {featuredProject.codeLink && (
+                    <a
+                      href={featuredProject.codeLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="outline-btn project-btn interactive"
+                    >
+                      <Github size={14} />
+                      <span>Code</span>
+                    </a>
+                  )}
                 </div>
               </div>
             </motion.div>
@@ -176,10 +227,7 @@ const Projects = () => {
         </AnimatePresence>
 
         {/* Standard Projects Grid */}
-        <motion.div 
-          className="projects-grid"
-          layout
-        >
+        <motion.div className="projects-grid" layout>
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((project) => (
               <motion.div
@@ -192,17 +240,17 @@ const Projects = () => {
                 className="glass-card project-card interactive"
               >
                 <div className="project-image-wrapper">
-                  <img 
-                    src={project.image} 
-                    alt={project.title} 
-                    className="project-image" 
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="project-image"
                   />
                 </div>
 
                 <div className="project-card-info">
                   <h3 className="project-title">{project.title}</h3>
                   <p className="project-desc">{project.description}</p>
-                  
+
                   <div className="project-tags">
                     {project.tags.map((tag, idx) => (
                       <span key={idx} className="project-tag">{tag}</span>
@@ -210,24 +258,28 @@ const Projects = () => {
                   </div>
 
                   <div className="project-actions">
-                    <a 
-                      href={project.demoLink} 
-                      target="_blank" 
-                      rel="noopener noreferrer" 
-                      className="glow-btn project-btn interactive"
-                    >
-                      <span>Live Demo</span>
-                      <ExternalLink size={14} />
-                    </a>
-                    <a 
-                      href={project.codeLink} 
-                      target="_blank" 
-                      rel="noopener noreferrer" 
-                      className="outline-btn project-btn interactive"
-                    >
-                      <Github size={14} />
-                      <span>Code</span>
-                    </a>
+                    {project.demoLink && (
+                      <a
+                        href={project.demoLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="glow-btn project-btn interactive"
+                      >
+                        <span>Live Demo</span>
+                        <ExternalLink size={14} />
+                      </a>
+                    )}
+                    {project.codeLink && (
+                      <a
+                        href={project.codeLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="outline-btn project-btn interactive"
+                      >
+                        <Github size={14} />
+                        <span>Code</span>
+                      </a>
+                    )}
                   </div>
                 </div>
               </motion.div>

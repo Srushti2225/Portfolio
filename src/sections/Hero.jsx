@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Mail, ArrowRight, Download } from 'lucide-react';
 import { motion } from 'framer-motion';
 import './Hero.css';
-import self from '../assets/self.jpg'
+import self from '../assets/self.png'
 
 // Custom inline SVG icons for brands (since lucide-react deprecated them in v0.400+)
 const Github = ({ size = 20, ...props }) => (
@@ -43,7 +43,10 @@ const Linkedin = ({ size = 20, ...props }) => (
 );
 
 const Hero = () => {
-  const roles = ["Frontend Developer", "Java Programmer", "Designer"];
+  const roles = ["Full-Stack Developer",
+  "Java Developer",
+  "Spring Boot Developer",
+  "React Developer"];
   const [roleIndex, setRoleIndex] = useState(0);
   const [currentText, setCurrentText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -158,10 +161,7 @@ const Hero = () => {
         </motion.div>
 
         <motion.p className="hero-description" variants={itemVariants}>
-          Computer Engineering student with strong foundations in Data Structures and Object-Oriented Programming. Skilled in 
-          developing responsive web applications using modern technologies and building modular, scalable solutions. Seeking an 
-          entry-level Software Engineering role to apply problem-solving and programming skills. 
-        </motion.p>
+          Computer Engineering student building scalable full-stack applications with Java, Spring Boot, and React. Passionate about clean code, secure APIs, and solving real-world problems. Seeking an entry-level Software Engineering role.</motion.p>
 
         {/* Buttons */}
         <motion.div className="hero-buttons" variants={itemVariants}>
@@ -174,8 +174,8 @@ const Hero = () => {
             <ArrowRight size={18} />
           </a>
           <a 
-            href="/Srushti-Katkar.pdf" 
-            download="Srushti-Katkar.pdf"
+            href="/Srushti-Katkar-Resume.pdf" 
+            download="Srushti-Katkar-Resume.pdf"
             className="outline-btn interactive"
           >
             Download Resume
