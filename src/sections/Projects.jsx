@@ -33,7 +33,7 @@ const Projects = () => {
     categories: ["Full Stack", "Java", "React.js"],
     description:
       "Deployed helpdesk platform where each organization's users, tickets, and analytics stay fully isolated. Features JWT-based role access for Employees, Agents, and Admins, 25+ REST APIs, ticket lifecycle tracking, and admin analytics dashboards.",
-    image: "https://plus.unsplash.com/premium_photo-1661766112409-837bef9f809c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    image: "/projects/workdesk.png",
     tags: ["Java", "Spring Boot", "React.js", "MySQL", "JWT"],
     highlights: [
       "Multi-tenant data isolation",
@@ -53,7 +53,7 @@ const Projects = () => {
       description:
         "Disney+ inspired streaming UI built with React.js and Tailwind CSS, fetching live movie data from the TMDB API with reusable components and responsive layouts.",
       image:
-        "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&q=80&w=600",
+        "/projects/disney-clone.png",
       tags: ["React.js", "Tailwind CSS", "JavaScript", "TMDB API"],
       demoLink: "https://disney-clone-alpha.vercel.app",
       codeLink: "https://github.com/srushti2225/disney-clone",
@@ -97,7 +97,7 @@ const Projects = () => {
       description:
         "Modern responsive landing page built with Tailwind CSS, with a clean mobile-first layout.",
       image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600",
+        "/projects/luxe.png",
       tags: ["HTML", "Tailwind CSS"],
       demoLink: "https://srushti2225.github.io/Tailwindcss-project/",
       codeLink: "https://github.com/srushti2225/Tailwindcss-project",
@@ -109,7 +109,7 @@ const Projects = () => {
       description:
         "Interactive restaurant menu with category filtering and a responsive design.",
       image:
-        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=600",
+        "/projects/restaurant-menu.png",
       tags: ["HTML", "CSS"],
       demoLink: "https://srushti2225.github.io/Restaurant-menu/",
       codeLink: "https://github.com/srushti2225/Restaurant-menu",
@@ -120,7 +120,7 @@ const Projects = () => {
       categories: ["Machine Learning"],
       description:
         "Multi-agent ML system that forecasts short-term Google Trends direction for user-selected keywords, compares four classifiers against time-series baselines, and returns explainable INVEST / WAIT / AVOID recommendations.",
-      image: "https://images.unsplash.com/photo-1647510284152-473953f84acc?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", 
+      image: "/projects/trendsense.png",
       tags: ["Python", "Scikit-learn", "XGBoost", "Hugging Face", "Google Trends API"],
       demoLink: "",
       codeLink: "https://github.com/shreyapatil05/TrendSense",
