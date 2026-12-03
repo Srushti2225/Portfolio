@@ -103,8 +103,8 @@ const Navbar = ({ theme, toggleTheme }) => {
 
           {/* Glowing Resume button */}
           <a 
-            href="/Srushti-Katkar.pdf" 
-            download="Srushti-Katkar.pdf"
+            href="/Srushti-Katkar-Resume.pdf" 
+            download="Srushti-Katkar-Resume.pdf"
             className="resume-btn interactive"
           >
             <span>Resume</span>
